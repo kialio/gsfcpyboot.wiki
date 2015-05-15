@@ -33,3 +33,7 @@
 * 16:40: Breakout - P. Hall
 * 17:00: Homework - All
 * 17:15: Adjourn
+
+## Office Hours - Thursday, June 11
+* 14:00 - 16:00: Building 33, Room E108
+* 14:00 - 16:00: Building 34, Room S291
