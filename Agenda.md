@@ -37,3 +37,19 @@
 ## Office Hours - Thursday, June 11
 * 14:00 - 16:00: Building 33, Room E108
 * 14:00 - 16:00: Building 34, Room S291
+
+## Day 3 - Friday, June 12
+* 09:00: Object Oriented Python - S. Waterbury
+* 10:00: Breakout - S. Waterbury
+* 10:30: Python Development I (Repositories, Packages, and Documentation) - E. Smith
+* 11:30: Breakout - E. Smith
+* 12:00: Lunch
+* 13:30: Python Development II (Engineering and Testing) - J. David
+* 14:30: Breakout - J. David
+* 15:00: Special Topic I (GUI/Web) - S. Waterbury
+* 15:30: Special Topic II (Machine Learning) - TBD
+* 16:00: White Board Topic I - TBD
+* 16:30: White Board Topic II - TBD
+* 17:00: Wrap-up/Feedback
+* 17:15: Adjourn
+
