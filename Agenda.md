@@ -19,15 +19,17 @@
 
 ## Day 2 - Wednesday, June 10
 * 09:00: Advanced Python - J. Kouatchou
-* 10:00: Breakout - J. Kouatchou
-* 11:30: Pandas - S. Waterbury
-* 12:30: Breakout - S. Waterbury
-* 13:00: Lunch
-* 14:30: Scientific Python I (SciPy) - A. Cucchiara 
-* 15:30: Breakout - A. Cucchiara
-* 16:00: Scientific Python II (Statistics and Modelling) - E. Smith 
-* 16:30: Breakout - E. Smith
-* 16:50: Scientific Python III (Basemap) - P. Hall
-* 17:10: Breakout - P. Hall
-* 17:30: Homework - All
-* 17:45: Adjourn
+* 09:45: Breakout - J. Kouatchou
+* 10:05: Pandas - S. Waterbury
+* 10:50: Breakout - S. Waterbury
+* 11:10: Scientific Python I (SciPy) - A. Cucchiara 
+* 11:55: Breakout - A. Cucchiara
+* 12:15: Lunch
+* 13:45: Advanced iPython - J. Perkins
+* 14:30: Breakout - J. Perkins
+* 14:50: Scientific Python II (Statistics and Modelling) - E. Smith 
+* 15:35: Breakout - E. Smith
+* 15:55: Scientific Python III (Basemap) - P. Hall
+* 16:40: Breakout - P. Hall
+* 17:00: Homework - All
+* 17:15: Adjourn
