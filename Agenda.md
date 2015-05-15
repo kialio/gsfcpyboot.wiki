@@ -25,7 +25,7 @@
 * 11:10: Scientific Python I (SciPy) - A. Cucchiara 
 * 11:55: Breakout - A. Cucchiara
 * 12:15: Lunch
-* 13:45: Advanced iPython - J. Perkins
+* 13:45: Advanced iPython [.ipynb](git@github.com:kialio/gsfcpyboot.git) - J. Perkins
 * 14:30: Breakout - J. Perkins
 * 14:50: Scientific Python II (Statistics and Modelling) - E. Smith 
 * 15:35: Breakout - E. Smith
