@@ -41,7 +41,7 @@
 ## Day 3 - Friday, June 12
 * 09:00: Object Oriented Python - S. Waterbury
 * 10:00: Breakout - S. Waterbury
-* 10:30: Python Development I (Repositories, Packages, and Documentation) - E. Smith
+* 10:30: Python Development I (Repos., Packages, and Docs.) - E. Smith
 * 11:30: Breakout - E. Smith
 * 12:00: Lunch
 * 13:30: Python Development II (Engineering and Testing) - J. David
