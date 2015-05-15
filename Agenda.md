@@ -1,1 +1,3 @@
-This is the agenda
+#Agenda
+
+##Day 1 - Mon, June 8
