@@ -1,5 +1,14 @@
 ##Day 1 - Mon, June 8
 
-* 09:00 AM: Setup and Welcome - Steve Waterbury
-* 09:30 AM: Introduction - Jamie Cohen
-* 10:00 AM: Breakout - Jamie Cohen
+* 09:00: Setup and Welcome - S. Waterbury
+* 09:30: Introduction - J. Cohen
+* 10:30: Breakout - J. Cohen
+* 11:00: Strings & File I/O - E. Winter
+* 12:00: Breakout - E. Winter
+* 12:30: Lunch
+* 14:00: Functions - T. Brandt
+* 15:00: Breakout - T. Brandt
+* 15:30: Numpy/Matplotlib - S. Zhu
+* 16:30: Breakout
+* 17:00: Homework - All
+* 17:15: Adjourn
