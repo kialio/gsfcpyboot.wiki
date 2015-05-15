@@ -12,3 +12,7 @@
 * 16:30: Breakout
 * 17:00: Homework - All
 * 17:15: Adjourn
+
+## Office Hours - Tues, June 9
+* 09:00 - 11:00: Building 33, Room H114
+* 14:00 - 16:00: Building 34, Room S291
