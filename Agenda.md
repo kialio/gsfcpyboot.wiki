@@ -18,7 +18,7 @@
 * 14:00 - 16:00: Building 34, Room S291
 
 ## Day 2 - Wednesday, June 10
-* 09:00: Advanced Python - J. Kouatchou
+* 09:00: [Advanced Python](https://github.com/JulesKouatchou/gsfcpyboot/tree/master/Day_02/PBC2015_AdvancedPython.ipynb) - J. Kouatchou
 * 09:45: Breakout - J. Kouatchou
 * 10:05: Pandas - S. Waterbury
 * 10:50: Breakout - S. Waterbury
