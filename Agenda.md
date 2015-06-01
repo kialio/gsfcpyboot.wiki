@@ -1,8 +1,8 @@
 ##Day 1 - Mon, June 8
 
 * 09:00: Setup and Welcome - S. Waterbury
-* 09:30: Introduction - J. Cohen
-* 10:30: Breakout - J. Cohen
+* 09:30: Introduction - D. Green
+* 10:30: Breakout - D. Green
 * 11:00: Strings & File I/O - E. Winter
 * 12:00: Breakout - E. Winter
 * 12:30: Lunch
