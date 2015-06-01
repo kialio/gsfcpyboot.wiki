@@ -22,7 +22,7 @@
 * 09:45: Breakout - J. Kouatchou
 * 10:05: Pandas - S. Waterbury
 * 10:50: Breakout - S. Waterbury
-* 11:10: Scientific Python I (SciPy) - A. Cucchiara 
+* 11:10: [Scientific Python I (SciPy)](https://github.com/JulesKouatchou/gsfcpyboot/tree/master/Day_02/PBC2015_IntroductionSciPy.ipynb) - A. Cucchiara 
 * 11:55: Breakout - A. Cucchiara
 * 12:15: Lunch
 * 13:45: [Advanced iPython](https://github.com/kialio/gsfcpyboot/blob/master/Day_01/03_Advanced_iPython/03_Advanced_iPython.ipynb) - J. Perkins
