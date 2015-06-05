@@ -29,7 +29,7 @@
 * 14:30: Breakout - J. Perkins
 * 14:50: Scientific Python II (Statistics and Modelling) - E. Smith 
 * 15:35: Breakout - E. Smith
-* 15:55: Scientific Python III (Basemap) - P. Hall
+* 15:55: [Scientific Python III (Basemap)](https://github.com/kialio/gsfcpyboot/blob/master/Day_02/05_Basemap) - P. Hall
 * 16:40: Breakout - P. Hall
 * 17:00: Homework - All
 * 17:15: Adjourn
