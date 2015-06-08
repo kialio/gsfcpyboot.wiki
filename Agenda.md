@@ -6,8 +6,8 @@
 * 11:00: Strings & File I/O - E. Winter
 * 12:00: Breakout - E. Winter
 * 12:30: Lunch
-* 14:00: Functions - T. Brandt
-* 15:00: Breakout - T. Brandt
+* 14:00: [Fun w Functions!](https://raw.githubusercontent.com/kialio/gsfcpyboot/master/Day_01/Functions.ipynb) - T. Brandt
+* 15:00: [Breakout](https://raw.githubusercontent.com/kialio/gsfcpyboot/master/Day_01/Functions.ipynb) - T. Brandt
 * 15:30: Numpy/Matplotlib - S. Zhu
 * 16:30: Breakout
 * 17:00: Homework - All
@@ -52,4 +52,3 @@
 * 16:30: White Board Topic II - TBD
 * 17:00: Wrap-up/Feedback
 * 17:15: Adjourn
-
