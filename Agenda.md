@@ -16,6 +16,7 @@
 ## Office Hours - Tuesday, June 9
 * 09:00 - 11:00: Building 33, Room H114
 * 14:00 - 16:00: Building 34, Room S291
+* 14:00 - 18:00: Building 28, Room S224
 
 ## Day 2 - Wednesday, June 10
 * 09:00: [Advanced Python](https://github.com/JulesKouatchou/gsfcpyboot/tree/master/Day_02/PBC2015_AdvancedPython.ipynb) - J. Kouatchou
@@ -37,6 +38,7 @@
 ## Office Hours - Thursday, June 11
 * 14:00 - 16:00: Building 33, Room E108
 * 14:00 - 16:00: Building 34, Room S291
+* 14:00 - 18:00: Building 28, Room S224
 
 ## Day 3 - Friday, June 12
 * 09:00: Object Oriented Python - S. Waterbury
