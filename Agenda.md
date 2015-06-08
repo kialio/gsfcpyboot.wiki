@@ -3,8 +3,8 @@
 * 09:00: Setup and Welcome - S. Waterbury
 * 09:30: [Introduction](http://nbviewer.ipython.org/github/kialio/gsfcpyboot/blob/master/Day_00/01_Introduction/dgreen_basicTraining.ipynb) - D. Green
 * 10:30: [Breakout](https://raw.githubusercontent.com/kialio/gsfcpyboot/master/Day_00/01_Introduction/tempature.py) - D. Green
-* 11:00: Strings & File I/O - E. Winter
-* 12:00: Breakout - E. Winter
+* 11:00: [Strings & File I/O](https://github.com/kialio/gsfcpyboot/tree/master/Day_00/02_Strings_and_FileIO) - E. Winter
+* 12:00: [Breakout](https://github.com/kialio/gsfcpyboot/tree/master/Day_00/02_Strings_and_FileIO) - E. Winter
 * 12:30: Lunch
 * 14:00: [Fun w Functions!](http://nbviewer.ipython.org/github/kialio/gsfcpyboot/blob/master/Day_00/03_Functions/Functions.ipynb) - T. Brandt
 * 15:00: [Breakout](http://nbviewer.ipython.org/github/kialio/gsfcpyboot/blob/master/Day_00/03_Functions/Functions.ipynb) - T. Brandt
