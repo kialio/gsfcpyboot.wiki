@@ -8,7 +8,7 @@
 * 12:30: Lunch
 * 14:00: [Fun w Functions!](http://nbviewer.ipython.org/github/kialio/gsfcpyboot/blob/master/Day_00/03_Functions/Functions.ipynb) - T. Brandt
 * 15:00: [Breakout](http://nbviewer.ipython.org/github/kialio/gsfcpyboot/blob/master/Day_00/03_Functions/Functions.ipynb) - T. Brandt
-* 15:30: Numpy/Matplotlib - S. Zhu
+* 15:30: [Numpy/Matplotlib](http://nbviewer.ipython.org/github/kialio/gsfcpyboot/blob/master/Day_00/04_Numpy_Matplotlib/szhu_NumpyMatplotlib.ipynb) - S. Zhu
 * 16:30: Breakout
 * 17:00: Homework - All
 * 17:15: Adjourn
