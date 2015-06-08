@@ -1,8 +1,8 @@
 ##Day 1 - Mon, June 8
 
 * 09:00: Setup and Welcome - S. Waterbury
-* 09:30: Introduction - D. Green
-* 10:30: Breakout - D. Green
+* 09:30: [Introduction](http://nbviewer.ipython.org/github/kialio/gsfcpyboot/blob/master/Day_00/01_Introduction/dgreen_basicTraining.ipynb) - D. Green
+* 10:30: [Breakout](https://raw.githubusercontent.com/kialio/gsfcpyboot/master/Day_00/01_Introduction/tempature.py) - D. Green
 * 11:00: Strings & File I/O - E. Winter
 * 12:00: Breakout - E. Winter
 * 12:30: Lunch
