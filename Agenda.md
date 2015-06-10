@@ -28,7 +28,7 @@
 * 12:15: Lunch
 * 13:45: [Advanced iPython](https://github.com/kialio/gsfcpyboot/blob/master/Day_01/03_Advanced_iPython/03_Advanced_iPython.ipynb) - J. Perkins
 * 14:30: Breakout - J. Perkins
-* 14:50: Scientific Python II (Statistics and Modelling) - E. Smith 
+* 14:50: [Scientific Python II (Mainly Modeling)](https://raw.githubusercontent.com/kialio/gsfcpyboot/master/Day_01/04_Scientific_Python_II/modeling.ipynb) - E. Smith 
 * 15:35: Breakout - E. Smith
 * 15:55: [Scientific Python III (Basemap)](https://github.com/kialio/gsfcpyboot/blob/master/Day_02/05_Basemap) - P. Hall
 * 16:40: Breakout - P. Hall
