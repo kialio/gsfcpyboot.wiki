@@ -50,7 +50,6 @@
 * 14:30: Breakout - J. David
 * 15:00: Special Topic I (GUI/Web) - S. Waterbury
 * 15:30: Special Topic II (Programming by Contract...) - Thomas Meyer
-* 16:00: White Board Topic I - Using netCDF and HDF in Python (Eric Winter)
-* 16:30: White Board Topic II - TBD
-* 17:00: Wrap-up/Feedback
-* 17:15: Adjourn
+* 16:00: White Board Topic I - Using netCDF in Python (Eric Winter)
+* 16:30: Wrap-up/Feedback
+* 16:45: Adjourn
